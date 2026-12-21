@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,Первый канал
-https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/we_mOClf7mw-dVHMpJ4Liw/stream/genetta-314.m9.rutube.ru/6stZWmriaSdGYPDdOkT-CA/1798293611/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/llhUXdLJyt8lNMlG_i_21Q/stream/genetta-330.m9.rutube.ru/bWivo4pKE9N0Bdw8cAe78g/1798478460/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
 #EXTINF:-1,Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 24
@@ -69,8 +69,6 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1,Моя Планета
 http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1,Телерадиокомпания 555 (Алушта)
-http://trk555.tv:8888/live
 #EXTINF:-1,Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1,ТВОЕ ТВ HD
