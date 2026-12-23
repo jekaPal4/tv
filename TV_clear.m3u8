@@ -1,0 +1,79 @@
+#EXTM3U
+#EXTINF:-1,Первый канал
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/we_mOClf7mw-dVHMpJ4Liw/stream/genetta-314.m9.rutube.ru/6stZWmriaSdGYPDdOkT-CA/1798293611/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
+#EXTINF:-1,Россия 1
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1,Россия 24
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1,Москва 24
+http://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
+#EXTINF:-1,НТВ
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-3122.rtbcdn.ru/ScFQb-B7k9VtonVs7kN1tw/stream/genetta-315.m9.rutube.ru/7QJjgYS1ap6aWTWJwIkhRg/1798293612/c37cd74192c6bc3d6cd6077c0c4fd686/720p_stream.m3u8
+#EXTINF:-1,Красная линия
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Пятница
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-345.rtbcdn.ru/fgIBe6GxujFzxZWNLTNbhw/stream/genetta-318.m9.rutube.ru/KBZRrwpU2USL5QBFTxpYsQ/1798293613/b77903b5e2a438f51cd6af9370af19c2/720p_stream.m3u8
+#EXTINF:-1,Суббота
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-372.rtbcdn.ru/YMFbY1PTzoIEUd757pOKxw/stream/genetta-319.m9.rutube.ru/ZnaN1zFfguna10fY6llM2Q/1798293614/310744c10a5809da38aa445c952976da/720p_stream.m3u8
+#EXTINF:-1,СТС
+http://95.47.156.60:8000/play/13/index.m3u8
+#EXTINF:-1,360°
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1,Первый Крымский
+https://live1.trkcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1,ТНТ
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-342.rtbcdn.ru/SU7ObzM5ku2QKw_QkQQymg/stream/genetta-317.m9.rutube.ru/-9_6PfHJX-f3062jYR6ESQ/1798293615/73968c8e1530993c8601b9d4127aeda9/720p_stream.m3u8
+#EXTINF:-1,ТНТ4
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-358.rtbcdn.ru/WWmdKSSBkGayufPOssR-Zg/stream/genetta-421.ntv.rutube.ru/xre5NIwGbd0Ah2aRZ8I6vA/1798293616/c801a7087e29a097192d74c270fbc6c1/720p_stream.m3u8
+#EXTINF:-1,Домашний
+http://95.47.156.60:8000/play/14/index.m3u8
+#EXTINF:-1,ТВЦ
+http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:-1,Звезда
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1,Солнце
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-342.rtbcdn.ru/9fM7nJuynUfA0pgotP9D4A/stream/genetta-417.ntv.rutube.ru/6qjqFCmAyOG6d2vDgXY6-A/1798293616/2dba20a8405e57935827cb5721c2b759/576p_stream.m3u8
+#EXTINF:-1,Мир
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1,Мир 24
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1,ОТР
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-3103.rtbcdn.ru/92RInm6AyK0RrkzORzLKOQ/stream/genetta-316.m9.rutube.ru/T1wlB1hYUwWWJRqJ7MNERA/1798293617/faa934385b83f9e8a92f5484defae5fa/720p_stream.m3u8
+#EXTINF:-1,ТВ-3
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-359.rtbcdn.ru/fCbWGVRuKRZTRb1pGDo4Sw/stream/genetta-318.m9.rutube.ru/Uy3MnrnddA5KjERRFx2J4Q/1798293619/3245ac607dc347be7756ef1bc667e1da/720p_stream.m3u8
+#EXTINF:-1,Рен ТВ
+http://89.232.68.194:8080/rentv/tracks-v3a1/index.m3u8
+#EXTINF:-1,12 канал
+http://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+#EXTINF:-1,Загородный
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/oY81eRGrdGGKm3beRqbYjA/stream/genetta-419.ntv.rutube.ru/PWfL6HD8WhM5neiH2aZJ6A/1798008734/406973c72e9d0449feef05ef7811ad01/720p_stream.m3u8
+#EXTINF:-1,ЛенТВ24
+https://salam-smf-crc2-d132.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/Vxkp2lkeJlujQ1CgsHulJw/stream/genetta-305.m9.rutube.ru/SX-RbTNkdaRMheCRyhESOg/1798293624/dd022de9cc6c8af89409513fa0a6117a/720p_stream.m3u8
+#EXTINF:-1,Истоки
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-375.rtbcdn.ru/d2aIZsrkLoooypEYwA8F7g/stream/genetta-318.m9.rutube.ru/XAv46R1F5le63EFZICWPMw/1798293625/503a8ac5ca6d738f05a147764f70215b/576p_stream.m3u8
+#EXTINF:-1,ОТС
+https://salam-smf-crel2-d133.rtbcdn.ru/dive/river-3-313.rtbcdn.ru/Jz8H0v_6eqhDzf5yBbePVA/stream/genetta-305.m9.rutube.ru/2zho-L-Ek0T_8r3t713-5A/1798293626/39c5bfe012402990e6402eded8bdc761/720p_stream.m3u8
+#EXTINF:-1,Югра
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1,ОТВ Приморья
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1,Волгоград 24
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8
+#EXTINF:-1,Краснодар
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1,ННТВ
+https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
+#EXTINF:-1,НТС Севастополь
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1,Русский Роман
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1,Моя Планета
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:-1,Глазами туриста
+http://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Большая Азия
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1,ТВОЕ ТВ HD
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1,Твоё ТВ HD Юмор
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
